@@ -1,0 +1,6 @@
+{
+  "name": "LA Americana Gourmet — Artisanal Bakehouse",
+  "description": "Artisanal bakery and gourmet bread house crafted with thoughtful ingredients, patient fermentation, and honest baking since 1985.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
